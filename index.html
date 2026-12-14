@@ -75,7 +75,7 @@ h2{font-size:30px;color:var(--navy);margin:0}
 .rule b{color:#ffd9d2;display:block;margin-bottom:6px}
 .chars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
 .char{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.char .face{font-size:40px}
+.char .face{font-size:40px}.char-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:16px;margin-bottom:12px}.profile{color:var(--muted);font-size:13px;margin:2px 0 8px}
 .char h3{margin:8px 0 2px;color:var(--navy)}
 .char .role{color:var(--coral2);font-weight:700;font-size:14px;margin:0 0 10px}
 .char p{margin:0;color:#54657c;font-size:15px}
@@ -243,9 +243,9 @@ footer .brand{justify-content:center;margin-bottom:10px}
 <section id="characters">
 <div class="sec-head"><h2 data-i18n="chars_h">登場人物</h2><span class="sec-sub" data-i18n="chars_sub">小釧國際貿易集團・庶務課的日常</span></div>
 <div class="chars">
-<div class="char"><div class="face">🌸</div><h3 data-i18n="c1_n">柚月晴（22）</h3><p class="role" data-i18n="c1_r">品牌行銷部・實習助理</p><p data-i18n="c1_d">台籍日名混血，黑色雙馬尾，同事叫她「小太陽」。冒失天然呆，但元氣和笑容永遠滿格，是圖鑑的收集者本人。</p></div>
-<div class="char"><div class="face">🩺</div><h3 data-i18n="c2_n">柚月嵐（31）</h3><p class="role" data-i18n="c2_r">保健室・駐診醫師／晴晴的姐姐</p><p data-i18n="c2_d">元氣爽朗，最愛開妹妹玩笑，常到行銷部抓人喝下午茶。加班與健康題材的吐槽擔當。</p></div>
-<div class="char"><div class="face">☕</div><h3 data-i18n="c3_n">黃語心（29）</h3><p class="role" data-i18n="c3_r">投資策略研究部・主任</p><p data-i18n="c3_d">冷靜理性，擅長用一句話收尾。會議、數字與薪水題材裡，她是全場最清醒的那個人。</p></div>
+<div class="char"><img class="char-img" src="char-yueqing.jpg" alt="柚月晴動畫插圖"><h3 data-i18n="c1_n">柚月晴（22）</h3><p class="role" data-i18n="c1_r">品牌行銷部・實習助理</p><p class="profile" data-i18n="c1_p">4/12 生・165 cm・黑色長雙馬尾</p><p data-i18n="c1_d">台籍日名混血，黑色雙馬尾，同事叫她「小太陽」。冒失天然呆，但元氣和笑容永遠滿格，是圖鑑的收集者本人。</p></div>
+<div class="char"><img class="char-img" src="char-yuelan.jpg" alt="柚月嵐動畫插圖"><h3 data-i18n="c2_n">柚月嵐（31）</h3><p class="role" data-i18n="c2_r">保健室・駐診醫師／晴晴的姐姐</p><p class="profile" data-i18n="c2_p">10/21 生・167 cm・紅棕色高雙馬尾</p><p data-i18n="c2_d">元氣爽朗，最愛開妹妹玩笑，常到行銷部抓人喝下午茶。加班與健康題材的吐槽擔當。</p></div>
+<div class="char"><img class="char-img" src="char-yuxin.jpg" alt="黃語心動畫插圖"><h3 data-i18n="c3_n">黃語心（29）</h3><p class="role" data-i18n="c3_r">投資策略研究部・主任</p><p class="profile" data-i18n="c3_p">167 cm・深栗色低馬尾</p><p data-i18n="c3_d">冷靜理性，擅長用一句話收尾。會議、數字與薪水題材裡，她是全場最清醒的那個人。</p></div>
 </div>
 </section>
 </main>
@@ -277,9 +277,9 @@ rule1:"<b>Rule 1・Smile First</b>When you can't read the situation, smile first
 rule2:"<b>Rule 2・Leave a Trace</b>Write every mix-up into the guide. Yesterday's embarrassment is tomorrow's capital for making colleagues laugh.",
 rule3:"<b>Rule 3・Leave on Time</b>Real smiles are limited edition, released after work. The ultimate survival goal: walk out of the office building alive.",
 chars_h:"Characters",chars_sub:"Daily life in the General Affairs corner of Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand Marketing・Intern Assistant",c1_d:"Taiwanese with a Japanese name, black twin tails, nicknamed “Little Sun”. Clumsy and airheaded, but her energy and smile are always at full charge — she is the collector of this guide.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Infirmary Doctor／Yueqing's big sister",c2_d:"Bright and hearty, loves teasing her little sister, often raids Marketing to drag people to afternoon tea. In charge of overtime-and-health banter.",
-c3_n:"Yuxin Huang (29)",c3_r:"Investment Strategy Research・Director",c3_d:"Calm and rational, ends any scene with one line. In meetings, numbers and salary stories, she is the clearest head in the room.",
+c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand Marketing・Intern Assistant",c1_p:"Born Apr 12・165 cm・Long black twin tails",c1_d:"Taiwanese with a Japanese name, black twin tails, nicknamed “Little Sun”. Clumsy and airheaded, but her energy and smile are always at full charge — she is the collector of this guide.",
+c2_n:"Yuelan Yuzuki (31)",c2_r:"Infirmary Doctor／Yueqing's big sister",c2_p:"Born Oct 21・167 cm・Reddish-brown high twin tails",c2_d:"Bright and hearty, loves teasing her little sister, often raids Marketing to drag people to afternoon tea. In charge of overtime-and-health banter.",
+c3_n:"Yuxin Huang (29)",c3_r:"Investment Strategy Research・Director",c3_p:"167 cm・Dark chestnut low ponytail",c3_d:"Calm and rational, ends any scene with one line. In meetings, numbers and salary stories, she is the clearest head in the room.",
 foot1:"柚月晴の職場サバイバル図鑑｜Photoreal illustrated stories・5 languages・Daily series",foot_fb:"Follow the series on Facebook →",
 foot2:"Yueqing is a fictional character; her photoreal look is AI-generated. Stories are works of fiction — any resemblance means it probably happened in your office too."},
 ja:{title:"柚月晴の職場サバイバル図鑑｜柚月晴的職場生存圖鑑",search:"図鑑を検索：会長、会議、コーヒー、猫…",count:n=>"全 "+n+" 格の図鑑",
@@ -300,9 +300,9 @@ rule1:"<b>心得一・笑顔が先</b>状況が読めないときは、まず笑
 rule2:"<b>心得二・失敗は記録</b>ドジは全部図鑑に書く。昨日の恥は、明日同僚を笑わせる資本になる。",
 rule3:"<b>心得三・定時退勤</b>本当の笑顔は限定品、退勤後に配布。サバイバルの最終目標は、生きてオフィスビルを出ること。",
 chars_h:"登場人物",chars_sub:"小釧国際貿易グループ・庶務課の日常",
-c1_n:"柚月晴（22）",c1_r:"ブランドマーケティング部・インターン",c1_d:"日本名を持つ台湾籍、黒いツインテール、同僚からは「小太陽」。おっちょこちょいで天然だけど、元気と笑顔はいつも満タン——図鑑の収集者本人。",
-c2_n:"柚月嵐（31）",c2_r:"保健室・駐在医／晴晴の姉",c2_d:"元気で明るく、妹をからかうのが大好き。よくマーケティング部に来て人を下午茶に連れ出す。残業と健康ネタのツッコミ担当。",
-c3_n:"黃語心（29）",c3_r:"投資戦略研究部・主任",c3_d:"冷静で理性的、一言で場を締める。会議・数字・給料ネタでは、部屋でいちばん頭が冴えている人。",
+c1_n:"柚月晴（22）",c1_r:"ブランドマーケティング部・インターン",c1_p:"4/12生・165cm・黒いロングツインテール",c1_d:"日本名を持つ台湾籍、黒いツインテール、同僚からは「小太陽」。おっちょこちょいで天然だけど、元気と笑顔はいつも満タン——図鑑の収集者本人。",
+c2_n:"柚月嵐（31）",c2_r:"保健室・駐在医／晴晴の姉",c2_p:"10/21生・167cm・赤茶色ハイツインテール",c2_d:"元気で明るく、妹をからかうのが大好き。よくマーケティング部に来て人を下午茶に連れ出す。残業と健康ネタのツッコミ担当。",
+c3_n:"黃語心（29）",c3_r:"投資戦略研究部・主任",c3_p:"167cm・ダークチェスナットの低ポニーテール",c3_d:"冷静で理性的、一言で場を締める。会議・数字・給料ネタでは、部屋でいちばん頭が冴えている人。",
 foot1:"柚月晴的職場生存圖鑑｜実写風イラスト・5言語連載・毎日更新",foot_fb:"Facebookで連載を追う →",
 foot2:"柚月晴は架空のキャラクターで、実写風の姿はAI生成です。物語は創作です。似ていたら、あなたの職場でも起きたのでしょう。"},
 de:{title:"Yueqings Büro-Überlebensführer｜柚月晴の職場サバイバル図鑑",search:"Im Führer suchen: Vorsitzende, Meeting, Kaffee, Katze…",count:n=>n+" Einträge gesammelt",
@@ -323,9 +323,9 @@ rule1:"<b>Regel 1・Lächeln zuerst</b>Wenn du die Lage nicht lesen kannst, läc
 rule2:"<b>Regel 2・Spuren hinterlassen</b>Schreib jede Verwechslung in den Führer. Die Peinlichkeit von gestern ist das Kapital, um morgen Kollegen zum Lachen zu bringen.",
 rule3:"<b>Regel 3・Pünktlich gehen</b>Echte Lächeln sind limitiert und werden nach Feierabend ausgegeben. Das ultimative Überlebensziel: lebend aus dem Bürogebäude gehen.",
 chars_h:"Figuren",chars_sub:"Alltag in der Allgemeinen Abteilung der Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand-Marketing・Praktikantin",c1_d:"Taiwanerin mit japanischem Namen, schwarze Zöpfe, Spitzname „Kleine Sonne“. Tollpatschig und verträumt, aber Energie und Lächeln immer voll geladen — sie ist die Sammlerin dieses Führers.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Betriebsärztin／Yueqings große Schwester",c2_d:"Hell und herzlich, neckt ihre kleine Schwester am liebsten und überfällt oft das Marketing, um Leute zum Nachmittagstee zu schleppen. Zuständig für Überstunden- und Gesundheits-Sprüche.",
-c3_n:"Yuxin Huang (29)",c3_r:"Investmentstrategie-Forschung・Direktorin",c3_d:"Ruhig und rational, beendet jede Szene mit einem Satz. Bei Meetings, Zahlen und Gehaltsthemen ist sie der klarste Kopf im Raum.",
+c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand-Marketing・Praktikantin",c1_p:"Geboren 12. Apr.・165 cm・Lange schwarze Zöpfe",c1_d:"Taiwanerin mit japanischem Namen, schwarze Zöpfe, Spitzname „Kleine Sonne“. Tollpatschig und verträumt, aber Energie und Lächeln immer voll geladen — sie ist die Sammlerin dieses Führers.",
+c2_n:"Yuelan Yuzuki (31)",c2_r:"Betriebsärztin／Yueqings große Schwester",c2_p:"Geboren 21. Okt.・167 cm・Rotbraune hohe Zöpfe",c2_d:"Hell und herzlich, neckt ihre kleine Schwester am liebsten und überfällt oft das Marketing, um Leute zum Nachmittagstee zu schleppen. Zuständig für Überstunden- und Gesundheits-Sprüche.",
+c3_n:"Yuxin Huang (29)",c3_r:"Investmentstrategie-Forschung・Direktorin",c3_p:"167 cm・Dunkelkastanienbrauner tiefer Pferdeschwanz",c3_d:"Ruhig und rational, beendet jede Szene mit einem Satz. Bei Meetings, Zahlen und Gehaltsthemen ist sie der klarste Kopf im Raum.",
 foot1:"柚月晴の職場サバイバル図鑑｜Fotorealistische Bildergeschichten・5 Sprachen・Tägliche Serie",foot_fb:"Serie auf Facebook folgen →",
 foot2:"Yueqing ist eine fiktive Figur; ihr fotorealistisches Aussehen ist KI-generiert. Die Geschichten sind Fiktion — Ähnlichkeiten bedeuten wohl, dass es in deinem Büro auch passiert ist."},
 fr:{title:"Le guide de survie au bureau de Yueqing｜柚月晴の職場サバイバル図鑑",search:"Chercher dans le guide : présidente, réunion, café, chat…",count:n=>n+" entrées collectées",
@@ -346,9 +346,9 @@ rule1:"<b>Règle 1・Sourire d'abord</b>Quand tu ne sais pas lire la situation, 
 rule2:"<b>Règle 2・Laisser une trace</b>Écris chaque confusion dans le guide. La honte d'hier est le capital pour faire rire les collègues demain.",
 rule3:"<b>Règle 3・Partir à l'heure</b>Les vrais sourires sont en édition limitée, distribués après le travail. L'objectif ultime de survie : sortir vivante de l'immeuble de bureaux.",
 chars_h:"Personnages",chars_sub:"Le quotidien du service des affaires générales de Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Marketing de marque・Stagiaire",c1_d:"Taïwanaise au nom japonais, couettes noires, surnommée « Petit Soleil ». Maladroite et tête en l'air, mais énergie et sourire toujours à pleine charge — c'est elle, la collectionneuse de ce guide.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Médecin de l'infirmerie／Grande sœur de Yueqing",c2_d:"Lumineuse et chaleureuse, adore taquiner sa petite sœur et débarque souvent au marketing pour entraîner les gens au thé de l'après-midi. Responsable des vannes heures sup et santé.",
-c3_n:"Yuxin Huang (29)",c3_r:"Recherche en stratégie d'investissement・Directrice",c3_d:"Calme et rationnelle, elle clôt chaque scène en une phrase. Réunions, chiffres, salaires : c'est la tête la plus claire de la pièce.",
+c1_n:"Yueqing Yuzuki (22)",c1_r:"Marketing de marque・Stagiaire",c1_p:"Née le 12 avril・165 cm・Longues couettes noires",c1_d:"Taïwanaise au nom japonais, couettes noires, surnommée « Petit Soleil ». Maladroite et tête en l'air, mais énergie et sourire toujours à pleine charge — c'est elle, la collectionneuse de ce guide.",
+c2_n:"Yuelan Yuzuki (31)",c2_r:"Médecin de l'infirmerie／Grande sœur de Yueqing",c2_p:"Née le 21 oct.・167 cm・Couettes hautes brun-roux",c2_d:"Lumineuse et chaleureuse, adore taquiner sa petite sœur et débarque souvent au marketing pour entraîner les gens au thé de l'après-midi. Responsable des vannes heures sup et santé.",
+c3_n:"Yuxin Huang (29)",c3_r:"Recherche en stratégie d'investissement・Directrice",c3_p:"167 cm・Queue basse châtain foncé",c3_d:"Calme et rationnelle, elle clôt chaque scène en une phrase. Réunions, chiffres, salaires : c'est la tête la plus claire de la pièce.",
 foot1:"柚月晴の職場サバイバル図鑑｜Histoires illustrées photoréalistes・5 langues・Série quotidienne",foot_fb:"Suivre la série sur Facebook →",
 foot2:"Yueqing est un personnage fictif ; son apparence photoréaliste est générée par IA. Les histoires sont des fictions — toute ressemblance signifie sans doute que c'est aussi arrivé dans ton bureau."}
 };
