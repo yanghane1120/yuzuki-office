@@ -92,14 +92,14 @@ h2{font-size:30px;color:var(--navy);margin:0}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:34px 0 46px;color:var(--muted);font-size:14px;text-align:center}
 footer .brand{justify-content:center;margin-bottom:10px}
 @media(max-width:820px){.langs button{padding:4px 8px;font-size:12px}.brand span{display:none}}@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:34px}.grid,.rules,.chars{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.nav a:not(.fb-btn){display:none}.story{padding:24px 20px}.stats{gap:20px}}
-</style>
+.nav a.on{color:var(--coral2);font-weight:800}section,.story{scroll-margin-top:96px}@media(max-width:820px){.topin{flex-wrap:wrap}.nav{order:3;margin-left:0;width:100%;gap:16px;flex-wrap:wrap}.nav a:not(.fb-btn){display:inline}}</style>
 </head>
 <body>
 <header class="top"><div class="topin">
-<a class="brand" href="#"><img src="yueqing-avatar.jpg" alt="柚月晴"><span data-i18n="brand">柚月晴的職場生存圖鑑</span></a>
+<a class="brand" href="index.html"><img src="yueqing-avatar.jpg" alt="柚月晴"><span data-i18n="brand">柚月晴的職場生存圖鑑</span></a>
 <div class="langs" id="langs"><button data-lang="zh">繁中</button><button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="de">DE</button><button data-lang="fr">FR</button></div>
 <nav class="nav">
-<a href="#catalog" data-i18n="nav_catalog">圖鑑目錄</a><a href="#stories" data-i18n="nav_stories">故事全文</a><a href="#characters" data-i18n="nav_chars">登場人物</a>
+<a class="on" href="index.html" data-i18n="nav_home">首頁</a><a href="articles.html" data-i18n="nav_articles">文章</a><a href="characters.html" data-i18n="nav_chars">登場人物</a>
 <a class="fb-btn" href="https://www.facebook.com/profile.php?id=61579364835762" target="_blank" rel="noopener" data-i18n="nav_fb">Facebook 粉專</a>
 </nav></div></header>
 
@@ -149,7 +149,7 @@ footer .brand{justify-content:center;margin-bottom:10px}
 <h3 data-i18n="ep1_t">報到第一天的「董事長帽」危機</h3>
 <p class="jp">入社初日の「会長キャップ」危機</p>
 <p data-i18n="ep1_s">把戴紅帽的董事長當成修車客訴大姊，還熱心遞名片指路——報到第一天，柚月晴就完成了全公司最難的成就。</p>
-<a class="read" href="#ep01" data-i18n="read">📖 讀這篇圖鑑</a>
+<a class="read" href="articles.html#ep01" data-i18n="read">📖 讀這篇圖鑑</a>
 </div></article>
 
 <article class="card" data-cat="meeting" data-text="會議 簡報 投影 貓咪 大螢幕 橘貓 領結">
@@ -159,7 +159,7 @@ footer .brand{justify-content:center;margin-bottom:10px}
 <h3 data-i18n="ep2_t">會議室大螢幕上的「貓咪簡報」</h3>
 <p class="jp">会議室スクリーンの「猫プレゼン」</p>
 <p data-i18n="ep2_s">主管說簡報你來投，柚月晴按下投影——大螢幕上不是 Q3 數據，是一隻戴小領結的橘貓，用「預算不批准」的眼神看著全場。</p>
-<a class="read" href="#ep02" data-i18n="read">📖 讀這篇圖鑑</a>
+<a class="read" href="articles.html#ep02" data-i18n="read">📖 讀這篇圖鑑</a>
 </div></article>
 
 <article class="card" data-cat="pantry" data-text="茶水間 咖啡豆 鮭魚 凍乾 許宜宸 貓咪罐子">
@@ -169,118 +169,22 @@ footer .brand{justify-content:center;margin-bottom:10px}
 <h3 data-i18n="ep3_t">茶水間的「高級咖啡豆」烏龍</h3>
 <p class="jp">給湯室の「高級コーヒー豆」事件</p>
 <p data-i18n="ep3_s">這罐深焙豆好香、顆粒好大——差點把董事長的頂級凍乾鮭魚磨成咖啡之前，許宜宸秘書及時出現了。</p>
-<a class="read" href="#ep03" data-i18n="read">📖 讀這篇圖鑑</a>
+<a class="read" href="articles.html#ep03" data-i18n="read">📖 讀這篇圖鑑</a>
 </div></article>
 </div>
 <div class="empty" id="empty" data-i18n="empty">這一格圖鑑還沒收集到。柚月晴正在出包的路上，敬請期待 🌸</div>
 </section>
 
-<section id="stories">
-<div class="sec-head"><h2 data-i18n="stories_h">📖 圖鑑故事全文</h2><span class="sec-sub" data-i18n="stories_sub">依所選語系顯示全文，官網版</span></div>
-
-<article class="story" id="ep01">
-<div class="meta"><span class="tag" data-i18n="cat_people">🤝 人際攻防</span><span><span data-i18n="no">圖鑑</span> No.01</span></div>
-<h3 data-i18n="ep1_t">報到第一天的「董事長帽」危機</h3>
-<p class="jp">入社初日の「会長キャップ」危機</p>
-<div class="cols">
-<div class="col" data-lang="zh"><h4>中文</h4>
-<p>報到第一天，柚月晴在電梯大廳看見一位戴著紅帽、寫著「Make Cats Great Again」的大姊，正對著樓層表皺眉。她立刻雙手捧上名片，元氣滿滿：「您好！我是品牌行銷部的柚月晴！您是來客訴的嗎？修車部門在三樓，我帶您去！」</p>
-<p>大姊沉默三秒，笑了：「小妹妹，我是唐釧瑄。這棟樓的董事長。」柚月晴的笑容當場凝固，名片差點掉在地上。</p>
-<p>沒想到董事長接過名片，拍拍她的肩：「不過你眼光不錯，貓糧預算的事，我們來聊聊。」報到第一天就被董事長記住名字——是福是禍，柚月晴決定先當成福。</p>
-<p><b>生存守則 No.01：</b>遞名片之前，先看清楚對方是誰。看不清楚的時候，笑容先遞出去也沒關係。</p></div>
-<div class="col" data-lang="ja"><h4>日本語</h4>
-<p>入社初日、柚月晴はエレベーターホールで「Make Cats Great Again」と書かれた赤いキャップをかぶり、フロア案内を見て眉をひそめる女性を見つけた。すぐに両手で名刺を差し出し、元気いっぱいに言った。「こんにちは！ブランドマーケティング部の柚月晴です！クレームのお客様ですか？整備部門は3階です、ご案内します！」</p>
-<p>女性は3秒黙って、笑った。「お嬢さん、私は唐釧瑄。このビルの会長よ。」柚月晴の笑顔はその場で固まり、名刺を落としそうになった。</p>
-<p>ところが会長は名刺を受け取り、肩を叩いた。「でも、いい目をしてるわね。キャットフード予算の話、しましょう。」入社初日に会長に名前を覚えられた——吉か凶か、柚月晴はとりあえず吉だと思うことにした。</p>
-<p><b>サバイバル心得 No.01：</b>名刺を渡す前に、相手が誰かよく見よう。よく見えないときは、先に笑顔を渡しても大丈夫。</p></div>
-<div class="col" data-lang="en"><h4>English</h4><p>On her first day, Yueqing spotted a woman in a red cap reading “Make Cats Great Again” frowning at the floor directory in the elevator lobby. She held out her name card with both hands, full of energy: “Hello! I'm Yueqing from Brand Marketing! Are you here with a complaint? The auto repair department is on the third floor, let me take you there!”</p><p>The woman paused for three seconds, then smiled. “Sweetheart, I'm Tang Chuanxuan. The chairwoman of this building.” Yueqing's smile froze; she nearly dropped the card.</p><p>But the chairwoman took the card and patted her shoulder. “You have a good eye, though. Let's talk about the cat food budget.” Remembered by the chairwoman on day one — blessing or curse, Yueqing decided to call it a blessing.</p><p><b>Survival Rule No.01:</b> Check who someone is before handing over your card. If you can't tell, leading with a smile is fine too.</p></div>
-<div class="col" data-lang="de"><h4>Deutsch</h4><p>An ihrem ersten Arbeitstag sah Yueqing in der Aufzugshalle eine Frau mit roter Kappe („Make Cats Great Again“), die stirnrunzelnd auf die Stockwerkstafel schaute. Sie hielt ihr mit beiden Händen ihre Visitenkarte hin, voller Energie: „Hallo! Ich bin Yueqing aus dem Brand-Marketing! Haben Sie eine Reklamation? Die Autowerkstatt ist im dritten Stock, ich bringe Sie hin!“</p><p>Die Frau schwieg drei Sekunden und lächelte dann. „Liebes Kind, ich bin Tang Chuanxuan. Die Vorstandsvorsitzende dieses Gebäudes.“ Yueqings Lächeln erstarrte; fast wäre ihr die Karte gefallen.</p><p>Doch die Vorsitzende nahm die Karte und klopfte ihr auf die Schulter. „Aber du hast ein gutes Auge. Lass uns über das Katzenfutter-Budget sprechen.“ Am ersten Tag von der Chefin beim Namen gekannt — Glück oder Fluch, Yueqing entschied sich für Glück.</p><p><b>Überlebensregel Nr. 01:</b> Schau erst, wer jemand ist, bevor du die Karte reichst. Wenn du es nicht erkennst, geht ein Lächeln voran auch in Ordnung.</p></div>
-<div class="col" data-lang="fr"><h4>Français</h4><p>Le premier jour, Yueqing aperçut dans le hall des ascenseurs une femme coiffée d'une casquette rouge « Make Cats Great Again », qui fronçait les sourcils devant le plan des étages. Elle lui tendit sa carte de visite à deux mains, pleine d'énergie : « Bonjour ! Je suis Yueqing, du marketing de marque ! Vous venez pour une réclamation ? Le service réparation auto est au troisième étage, je vous y conduis ! »</p><p>La femme se tut trois secondes, puis sourit. « Ma petite, je suis Tang Chuanxuan. La présidente de cet immeuble. » Le sourire de Yueqing se figea ; elle faillit lâcher sa carte.</p><p>Mais la présidente prit la carte et lui tapota l'épaule. « Tu as l'œil, en tout cas. Parlons du budget croquettes. » Connue de la présidente dès le premier jour — chance ou malédiction, Yueqing décida que c'était une chance.</p><p><b>Règle de survie n°01 :</b> Regarde qui est la personne avant de tendre ta carte. Si tu ne sais pas, commencer par un sourire, c'est bien aussi.</p></div>
-</div></article>
-
-<article class="story" id="ep02">
-<div class="meta"><span class="tag" data-i18n="cat_meeting">📊 會議生存</span><span><span data-i18n="no">圖鑑</span> No.02</span></div>
-<h3 data-i18n="ep2_t">會議室大螢幕上的「貓咪簡報」</h3>
-<p class="jp">会議室スクリーンの「猫プレゼン」</p>
-<div class="cols">
-<div class="col" data-lang="zh"><h4>中文</h4>
-<p>報到第二天，主管說：「柚月晴，簡報你來投。」她抱著筆電衝進會議室，插線、開機、按下投影——大螢幕亮起來的那一秒，全場安靜。螢幕上不是 Q3 數據，是一隻戴著小領結的橘貓，正用「這份預算我不批准」的眼神看著大家。</p>
-<p>原來她昨晚在家做簡報做到睡著，貓咪踩過鍵盤，把封面換成了自己的自拍照。她手忙腳亂想切回來，還不小心按到放大，貓臉瞬間佔滿整面牆，連董事長都笑出聲：「這位新同事，氣勢不錯。」</p>
-<p>最後簡報還是順利講完了，只是大家記住的不是數據，是那隻貓。柚月晴想：連出包都出得這麼有記憶點，我是不是天生適合做行銷？</p>
-<p><b>生存守則 No.02：</b>投影前先預覽。出包了也別慌——把場子救回來的人，大家記得更久。</p></div>
-<div class="col" data-lang="ja"><h4>日本語</h4>
-<p>入社2日目、上司が言った。「柚月晴、プレゼンの投影をお願い。」ノートPCを抱えて会議室に駆け込み、ケーブルを差し、投影ボタンを押した——スクリーンが光った瞬間、部屋中が静まり返った。映っていたのはQ3のデータではなく、小さな蝶ネクタイをつけた茶トラ猫。「この予算は承認しない」という目で全員を見ていた。</p>
-<p>昨夜、家で資料を作りながら寝落ちし、猫がキーボードを歩いて表紙を自分の自撮りに差し替えていたのだ。慌てて戻そうとして拡大ボタンを押してしまい、猫の顔が壁一面に。会長まで笑い出した。「この新入社員、なかなかの存在感ね。」</p>
-<p>プレゼンは無事に終わった。ただ、みんなが覚えていたのはデータではなく、あの猫だった。柚月晴は思った。失敗までこんなに記憶に残るなんて、私、マーケティングに向いてるかも？</p>
-<p><b>サバイバル心得 No.02：</b>投影前にプレビューを。失敗しても慌てない——場を救った人のほうが、長く覚えてもらえる。</p></div>
-<div class="col" data-lang="en"><h4>English</h4><p>On day two, her manager said, “Yueqing, you run the slides.” She rushed into the meeting room with her laptop, plugged in, and hit project — the room went silent. On the big screen was not Q3 data. It was an orange cat in a tiny bow tie, staring at everyone like, “I do not approve this budget.”</p><p>She had fallen asleep making the deck at home, and her cat had walked across the keyboard and replaced the cover with his selfie. Panicking, she hit zoom by mistake and his face filled the entire wall. Even the chairwoman laughed: “This new colleague has presence.”</p><p>The presentation still went fine — everyone just remembered the cat instead of the numbers. Yueqing thought: even my mistakes are memorable. Maybe I was born for marketing?</p><p><b>Survival Rule No.02:</b> Preview before you project. And if it goes wrong, don't panic — the person who saves the room is remembered longest.</p></div>
-<div class="col" data-lang="de"><h4>Deutsch</h4><p>Am zweiten Tag sagte ihr Vorgesetzter: „Yueqing, du projizierst die Folien.“ Sie stürmte mit dem Laptop in den Besprechungsraum, steckte das Kabel ein und drückte auf Projizieren — der Raum wurde still. Auf der großen Leinwand standen keine Q3-Zahlen. Es war eine orange Katze mit kleiner Fliege, die alle ansah wie: „Dieses Budget genehmige ich nicht.“</p><p>Sie war zu Hause über der Präsentation eingeschlafen, und ihre Katze war über die Tastatur gelaufen und hatte die Titelfolie durch ihr Selfie ersetzt. In Panik drückte sie versehentlich auf Zoom, und das Katzengesicht füllte die ganze Wand. Sogar die Vorsitzende lachte: „Diese neue Kollegin hat Präsenz.“</p><p>Die Präsentation lief trotzdem gut — nur erinnerten sich alle an die Katze statt an die Zahlen. Yueqing dachte: Selbst meine Fehler bleiben in Erinnerung. Vielleicht bin ich fürs Marketing geboren?</p><p><b>Überlebensregel Nr. 02:</b> Vorschau vor dem Projizieren. Und wenn es schiefgeht, keine Panik — wer den Raum rettet, bleibt am längsten in Erinnerung.</p></div>
-<div class="col" data-lang="fr"><h4>Français</h4><p>Le deuxième jour, son manager dit : « Yueqing, c'est toi qui projettes. » Elle fonça dans la salle de réunion avec son ordinateur, brancha le câble et lança la projection — la pièce se tut. Sur le grand écran, pas de chiffres du T3. Un chat roux portant un petit nœud papillon regardait tout le monde d'un air de dire : « Je n'approuve pas ce budget. »</p><p>Elle s'était endormie en préparant le diaporama à la maison, et son chat avait marché sur le clavier et remplacé la couverture par son selfie. Affolée, elle appuya par erreur sur le zoom, et le visage du chat remplit tout le mur. Même la présidente éclata de rire : « Cette nouvelle recrue a de la présence. »</p><p>La présentation se déroula quand même bien — tout le monde retint le chat plutôt que les chiffres. Yueqing se dit : même mes bêtises sont mémorables. Je suis peut-être née pour le marketing ?</p><p><b>Règle de survie n°02 :</b> Prévisualise avant de projeter. Et si ça tourne mal, pas de panique — c'est celle qui sauve la salle dont on se souvient le plus longtemps.</p></div>
-</div></article>
-
-<article class="story" id="ep03">
-<div class="meta"><span class="tag" data-i18n="cat_pantry">☕ 茶水間日常</span><span><span data-i18n="no">圖鑑</span> No.03</span></div>
-<h3 data-i18n="ep3_t">茶水間的「高級咖啡豆」烏龍</h3>
-<p class="jp">給湯室の「高級コーヒー豆」事件</p>
-<div class="cols">
-<div class="col" data-lang="zh"><h4>中文</h4>
-<p>茶水間裡，柚月晴盯著一罐沒貼標籤的「咖啡豆」研究了半天：顆粒好大、顏色好深、聞起來還有海鮮的香氣。「這一定是董事長的頂級深焙豆，」她煞有介事地點頭，「磨一杯給大家提神，順便展現我的貼心！」</p>
-<p>磨豆機的蓋子才剛打開，許宜宸秘書的聲音從背後幽幽傳來：「柚月晴。那是董事長的貓的，頂級凍乾鮭魚。」</p>
-<p>柚月晴緩緩把蓋子蓋回去，雙手合十對罐子鞠躬：「對不起，我差點把你的午餐磨成咖啡。」那天下午，她用自己的零食跟那隻貓道了歉——雖然貓不在場，但心意到了。</p>
-<p><b>生存守則 No.03：</b>沒貼標籤的罐子不要亂動。茶水間的東西，每一樣都有主人，包括貓。</p></div>
-<div class="col" data-lang="ja"><h4>日本語</h4>
-<p>給湯室で、柚月晴はラベルのない「コーヒー豆」の缶をじっと見つめていた。粒が大きく、色が濃く、海鮮の香りがする。「これはきっと会長の高級深煎り豆。みんなのために挽いて、気配り上手アピールしちゃおう！」</p>
-<p>ミルの蓋を開けた瞬間、後ろから許宜宸秘書の声が静かに響いた。「柚月晴さん。それ、会長の猫の、高級フリーズドライ鮭です。」</p>
-<p>柚月晴はそっと蓋を閉め、缶に向かって手を合わせてお辞儀した。「ごめんなさい、あなたのランチをコーヒーにするところでした。」その日の午後、彼女は自分のおやつで猫に謝った——猫はいなかったけど、気持ちは届いたはず。</p>
-<p><b>サバイバル心得 No.03：</b>ラベルのない缶は勝手に触らない。給湯室のものには、猫のものも含めて、すべて持ち主がいる。</p></div>
-<div class="col" data-lang="en"><h4>English</h4><p>In the pantry, Yueqing studied an unlabeled jar of “coffee beans”: big pieces, dark color, and a hint of seafood in the aroma. “These must be the chairwoman's premium dark roast,” she nodded wisely. “I'll grind a cup for everyone and show how thoughtful I am!”</p><p>The moment she opened the grinder, Secretary Xu Yichen's voice drifted from behind her: “Yueqing. That is the chairwoman's cat's premium freeze-dried salmon.”</p><p>Yueqing slowly closed the lid and bowed to the jar with palms together. “Sorry. I almost ground your lunch into coffee.” That afternoon she apologized to the cat with her own snacks — the cat wasn't there, but the sentiment surely arrived.</p><p><b>Survival Rule No.03:</b> Don't touch unlabeled jars. Everything in the pantry has an owner — including the cat.</p></div>
-<div class="col" data-lang="de"><h4>Deutsch</h4><p>In der Teeküche studierte Yueqing ein unbeschriftetes Glas „Kaffeebohnen“: große Stücke, dunkle Farbe und ein Hauch von Meeresfrüchten im Duft. „Das ist bestimmt die Premium-Dunkelröstung der Vorsitzenden“, nickte sie weise. „Ich mahle eine Tasse für alle und zeige, wie aufmerksam ich bin!“</p><p>Kaum hatte sie die Mühle geöffnet, erklang hinter ihr die Stimme von Sekretärin Xu Yichen: „Yueqing. Das ist der Premium-Gefrierlachs der Katze der Vorsitzenden.“</p><p>Yueqing schloss langsam den Deckel und verneigte sich mit gefalteten Händen vor dem Glas. „Entschuldigung. Fast hätte ich dein Mittagessen zu Kaffee gemahlen.“ Am Nachmittag entschuldigte sie sich bei der Katze mit ihren eigenen Snacks — die Katze war nicht da, aber die Geste kam sicher an.</p><p><b>Überlebensregel Nr. 03:</b> Unbeschriftete Gläser nicht anfassen. Alles in der Teeküche hat einen Besitzer — auch die Katze.</p></div>
-<div class="col" data-lang="fr"><h4>Français</h4><p>Dans l'office, Yueqing étudia un bocal sans étiquette de « grains de café » : de gros morceaux, une couleur sombre, et un parfum de fruits de mer. « C'est sûrement la torréfaction premium de la présidente », hocha-t-elle la tête d'un air entendu. « Je vais en moudre une tasse pour tout le monde et montrer comme je suis attentionnée ! »</p><p>À peine eut-elle ouvert le moulin que la voix de la secrétaire Xu Yichen s'éleva derrière elle : « Yueqing. C'est le saumon lyophilisé premium du chat de la présidente. »</p><p>Yueqing referma lentement le couvercle et s'inclina devant le bocal, mains jointes. « Pardon. J'ai failli moudre ton déjeuner en café. » Cet après-midi-là, elle s'excusa auprès du chat avec ses propres collations — le chat n'était pas là, mais l'intention, elle, est sûrement arrivée.</p><p><b>Règle de survie n°03 :</b> Ne touche pas aux bocaux sans étiquette. Tout, dans l'office, a un propriétaire — y compris le chat.</p></div>
-</div></article>
-</section>
-
-<section>
-<div class="survival">
-<h2 data-i18n="rules_h">🌸 柚月晴的生存守則</h2>
-<p style="color:#c9d9ea;margin:8px 0 0" data-i18n="rules_sub">柚月晴のサバイバル心得——出包不可怕，沒收集起來才可惜。</p>
-<div class="rules">
-<div class="rule" data-i18n="rule1"><b>守則一・笑容先行</b>看不清楚狀況的時候，先笑。笑容是 OL 的第一道防線，也是最便宜的危機處理。</div>
-<div class="rule" data-i18n="rule2"><b>守則二・出包要留痕</b>每一次烏龍都寫進圖鑑。昨天丟的臉，是明天逗同事笑的資本。</div>
-<div class="rule" data-i18n="rule3"><b>守則三・下班準時</b>真笑限量供應，下班才發放。生存的終極目標，是活著走出辦公大樓。</div>
-</div></div>
-</section>
-
-<section id="characters">
-<div class="sec-head"><h2 data-i18n="chars_h">登場人物</h2><span class="sec-sub" data-i18n="chars_sub">小釧國際貿易集團・庶務課的日常</span></div>
-<div class="chars">
-<div class="char"><img class="char-img" src="char-yueqing.jpg" alt="柚月晴動畫插圖"><h3 data-i18n="c1_n">柚月晴（22）</h3><p class="role" data-i18n="c1_r">品牌行銷部・實習助理</p><p class="profile" data-i18n="c1_p">4/12 生・165 cm・黑色長雙馬尾</p><p data-i18n="c1_d">台日混血（橫濱爸爸、台南媽媽），黑色雙馬尾，同事叫她「小太陽」。冒失天然呆，愛貓、愛唱歌，夢想開一間音樂加貓咪的雙語咖啡店——圖鑑的收集者本人。</p></div>
-<div class="char"><img class="char-img" src="char-yuelan.jpg" alt="柚月嵐動畫插圖"><h3 data-i18n="c2_n">柚月嵐（31）</h3><p class="role" data-i18n="c2_r">保健室・駐診醫師／晴晴的姐姐</p><p class="profile" data-i18n="c2_p">10/21 生・167 cm・紅棕色高雙馬尾</p><p data-i18n="c2_d">元氣爽朗，最愛開妹妹玩笑，常到行銷部抓人喝下午茶。加班與健康題材的吐槽擔當。</p></div>
-<div class="char"><img class="char-img" src="char-yuxin.jpg" alt="黃語心動畫插圖"><h3 data-i18n="c3_n">黃語心（29）</h3><p class="role" data-i18n="c3_r">投資策略研究部・主任</p><p class="profile" data-i18n="c3_p">167 cm・深栗色低馬尾</p><p data-i18n="c3_d">冷靜理性，擅長用一句話收尾。會議、數字與薪水題材裡，她是全場最清醒的那個人。</p></div>
-<div class="char"><img class="char-img" src="char-tang.jpg" alt="唐釧瑄（27）動畫插圖"><h3 data-i18n="c4_n">唐釧瑄（27）</h3><p class="role" data-i18n="c4_r">小釧集團・董事長</p><p class="profile" data-i18n="c4_p">9/9 生・金色長髮</p><p data-i18n="c4_d">奇怪的老闆，子公司一大堆；柚月晴待的是總公司，總公司也很怪，養了一大堆貓。她傲嬌工作狂，紅帽寫著 Make Cats Great Again。</p></div>
-<div class="char"><img class="char-img" src="char-yichen.jpg" alt="許宜宸（26）動畫插圖"><h3 data-i18n="c5_n">許宜宸（26）</h3><p class="role" data-i18n="c5_r">董事長秘書</p><p class="profile" data-i18n="c5_p">1/11 生・168 cm・銀紫粉漸層長捲髮</p><p data-i18n="c5_d">東大政治系，理性、紀律、執行力滿點；私下溫柔懶散，還會吐槽裝冷靜的自己。</p></div>
-<div class="char"><img class="char-img" src="char-kexin.jpg" alt="林可馨（24）動畫插圖"><h3 data-i18n="c6_n">林可馨（24）</h3><p class="role" data-i18n="c6_r">行政助理／晴晴的閨蜜</p><p class="profile" data-i18n="c6_p">4/21 生・162 cm</p><p data-i18n="c6_d">踏實勤奮，一邊喊累一邊把事情做好；咖啡灑到筆電時的急救反應是她的招牌。</p></div>
-<div class="char"><img class="char-img" src="char-siyu.jpg" alt="賴思妤（23）動畫插圖"><h3 data-i18n="c7_n">賴思妤（23）</h3><p class="role" data-i18n="c7_r">行銷部・資深網路行銷經理</p><p class="profile" data-i18n="c7_p">7/15 生・162 cm</p><p data-i18n="c7_d">表面文靜，腦袋超快，社群後台的操控者；幫輕小說家畫過 198 本封面。</p></div>
-<div class="char"><img class="char-img" src="char-shenying.jpg" alt="沈櫻（22）動畫插圖"><h3 data-i18n="c8_n">沈櫻（22）</h3><p class="role" data-i18n="c8_r">交易室室長</p><p class="profile" data-i18n="c8_p">2/28 生・168 cm・黑色長髮</p><p data-i18n="c8_d">講話溫柔活潑，喜歡貓布偶；專心做事時會切換成冷靜的第二人格。</p></div>
-<div class="char"><img class="char-img" src="char-wanlin.jpg" alt="蘇婉琳（22）動畫插圖"><h3 data-i18n="c9_n">蘇婉琳（22）</h3><p class="role" data-i18n="c9_r">文化出版集團・總編輯</p><p class="profile" data-i18n="c9_p">3/7 生・167 cm</p><p data-i18n="c9_d">完美主義、責任感強，不擅拒絕別人；愛收集鋼筆，愛看網路小說。</p></div>
-<div class="char"><img class="char-img" src="char-yurou.jpg" alt="高語柔（27）動畫插圖"><h3 data-i18n="c10_n">高語柔（27）</h3><p class="role" data-i18n="c10_r">控制系統／AI 演算法專家</p><p class="profile" data-i18n="c10_p">11/12 生・167 cm・深紫色長馬尾</p><p data-i18n="c10_d">專注、意志強、直覺敏銳，「零秒煞車計劃」的首席專家。</p></div>
-<div class="char"><img class="char-img" src="char-lucia.jpg" alt="露西亞・加洛（29）動畫插圖"><h3 data-i18n="c11_n">露西亞・加洛（29）</h3><p class="role" data-i18n="c11_r">機械材料專家</p><p class="profile" data-i18n="c11_p">9/3 生・170 cm・金色短馬尾</p><p data-i18n="c11_d">義大利女性，完美主義，公差要求到 0.01mm；情緒直率，有問題直接說。</p></div>
-<div class="char"><img class="char-img" src="char-yutang.jpg" alt="張羽棠（24）動畫插圖"><h3 data-i18n="c12_n">張羽棠（24）</h3><p class="role" data-i18n="c12_r">汽車保養場技師</p><p class="profile" data-i18n="c12_p">8/15 生・165 cm</p><p data-i18n="c12_d">沉穩冷靜、講話簡短；一遇到故障不懂的客人，技術名詞就連發。</p></div>
-<div class="char"><img class="char-img" src="char-yuchen.jpg" alt="蘇語晨（24）動畫插圖"><h3 data-i18n="c13_n">蘇語晨（24）</h3><p class="role" data-i18n="c13_r">派出所警員</p><p class="profile" data-i18n="c13_p">5/19 生・166 cm</p><p data-i18n="c13_d">開朗親切有耐心，美術系出身、晴晴的好友，目標是考上偵查佐。</p></div>
-<div class="char"><img class="char-img" src="char-yunjie.jpg" alt="李昀潔（25）動畫插圖"><h3 data-i18n="c14_n">李昀潔（25）</h3><p class="role" data-i18n="c14_r">派出所警員</p><p class="profile" data-i18n="c14_p">10/12 生・166 cm</p><p data-i18n="c14_d">正義感強、凡事有原則，對老人與弱勢特別有同理心。</p></div>
-<div class="char"><img class="char-img" src="char-zhixia.jpg" alt="林知夏（6）動畫插圖"><h3 data-i18n="c15_n">林知夏（6）</h3><p class="role" data-i18n="c15_r">小小觀察家</p><p class="profile" data-i18n="c15_p">7/20 生・112 cm・栗色雙馬尾</p><p data-i18n="c15_d">靜靜觀察世界的小女孩，常和貓一起出現，是 OL 們的療癒擔當。</p></div>
-
-</div>
-</section>
 </main>
 
-<section id="recommend"><h2 data-i18n="rec_h">友情推薦</h2><p class="sub" data-i18n="rec_sub">同一個宇宙的其他角落，也去逛逛。</p>
+<section id="recommend" class="wrap"><h2 data-i18n="rec_h">友情推薦</h2><p class="sub" data-i18n="rec_sub">同一個宇宙的其他角落，也去逛逛。</p>
 <div class="recs">
 <a class="rec" href="https://yanghane1120.github.io/hamagm/" target="_blank" rel="noopener"><div class="ric">🐱</div><h3>HAMAGM</h3><p data-i18n="rec1_d">AI 貓咪短劇，每支都讓貓來解決人類的麻煩。</p></a>
 <a class="rec" href="https://yanghane1120.github.io/Nameless-Summer/index.html#story" target="_blank" rel="noopener"><div class="ric">🌸</div><h3 data-i18n="rec2_n">雨巷三花與無名之夏</h3><p data-i18n="rec2_d">劇情向視覺小說，官采澄與三花貓的夏天，開發中。</p></a>
 <a class="rec" href="https://yanghane1120.github.io/lazylife/" target="_blank" rel="noopener"><div class="ric">🐰</div><h3 data-i18n="rec3_n">小比兔 LazyLife</h3><p data-i18n="rec3_d">低耗能日常，躺平哲學。小比兔和朋友們的圖文。</p></a>
 </div></section>
 <footer><div class="wrap">
-<a class="brand" href="#"><img src="yueqing-avatar.jpg" alt=""><span data-i18n="brand">柚月晴的職場生存圖鑑</span></a>
+<a class="brand" href="index.html"><img src="yueqing-avatar.jpg" alt=""><span data-i18n="brand">柚月晴的職場生存圖鑑</span></a>
 <p><span data-i18n="foot1">柚月晴の職場サバイバル図鑑｜真人圖文・五語連載・每日更新</span><br>
 <a href="https://www.facebook.com/profile.php?id=61579364835762" target="_blank" rel="noopener" style="color:var(--coral2);font-weight:700" data-i18n="foot_fb">Facebook 粉專追連載 →</a></p>
 <p data-i18n="foot2">柚月晴為虛擬角色，真人版形象為 AI 生成。故事為創作，如有雷同，那一定是你的辦公室也發生過。</p>
@@ -300,15 +204,15 @@ ep1_t:"The “Chairwoman Cap” Crisis on Day One",ep1_s:"She mistook the red-ca
 ep2_t:"The “Cat Presentation” on the Meeting Screen",ep2_s:"Her manager said “you run the slides.” She hit project — and the big screen showed not Q3 data, but an orange cat in a bow tie judging the whole room.",
 ep3_t:"The “Premium Coffee Beans” Mix-Up in the Pantry",ep3_s:"These beans smell so rich, the pieces so big — Secretary Xu arrived just before she ground the chairwoman's premium freeze-dried salmon into coffee.",
 empty:"This entry hasn't been collected yet. Yueqing is on her way to blunder — stay tuned 🌸",
-stories_h:"📖 Full Stories",stories_sub:"Full story in your selected language, official site edition",
-rules_h:"🌸 Yueqing's Survival Rules",rules_sub:"柚月晴のサバイバル心得 — blunders aren't scary; not collecting them is the waste.",
-rule1:"<b>Rule 1・Smile First</b>When you can't read the situation, smile first. A smile is an OL's first line of defense, and the cheapest crisis management.",
-rule2:"<b>Rule 2・Leave a Trace</b>Write every mix-up into the guide. Yesterday's embarrassment is tomorrow's capital for making colleagues laugh.",
-rule3:"<b>Rule 3・Leave on Time</b>Real smiles are limited edition, released after work. The ultimate survival goal: walk out of the office building alive.",
-chars_h:"Characters",chars_sub:"Daily life in the General Affairs corner of Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand Marketing・Intern Assistant",c1_p:"Born Apr 12・165 cm・Long black twin tails",c1_d:"Taiwanese-Japanese (Yokohama dad, Tainan mom), black twin tails, nicknamed “Little Sun”. Clumsy and airheaded, loves cats and singing, dreams of a bilingual music-and-cat café — she is the collector of this guide.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Infirmary Doctor／Yueqing's big sister",c2_p:"Born Oct 21・167 cm・Reddish-brown high twin tails",c2_d:"Bright and hearty, loves teasing her little sister, often raids Marketing to drag people to afternoon tea. In charge of overtime-and-health banter.",
-c3_n:"Yuxin Huang (29)",c3_r:"Investment Strategy Research・Director",c3_p:"167 cm・Dark chestnut low ponytail",c3_d:"Calm and rational, ends any scene with one line. In meetings, numbers and salary stories, she is the clearest head in the room.",c4_n:"Chuanxuan Tang (27)",c4_r:"Xiaochuan Group・Chairwoman",c4_p:"Born Sep 9・Long blonde hair",c4_d:"A strange boss with subsidiaries everywhere; Yueqing works at headquarters, which is also strange — it keeps a whole lot of cats. Tsundere workaholic, red cap: Make Cats Great Again.",c5_n:"Yichen Xu (26)",c5_r:"Chairwoman's Secretary",c5_p:"Born Jan 11・168 cm・Silver-violet-pink waves",c5_d:"Tokyo University politics grad: rational, disciplined, unstoppable. Off duty, gentle, lazy, and roasts her own cool act.",c6_n:"Kexin Lin (24)",c6_r:"Admin Assistant／Yueqing's bestie",c6_p:"Born Apr 21・162 cm",c6_d:"Down-to-earth and diligent, complaining she's tired while finishing everything. Famous for coffee-on-laptop rescue reflexes.",c7_n:"Siyu Lai (23)",c7_r:"Marketing・Senior Digital Marketing Manager",c7_p:"Born Jul 15・162 cm",c7_d:"Quiet on the surface, lightning-fast brain, runs the social backend. Has drawn 198 light-novel covers.",c8_n:"Ying Shen (22)",c8_r:"Trading Room Chief",c8_p:"Born Feb 28・168 cm・Long black hair",c8_d:"Gentle, bubbly, loves cat plushies; when focused, switches to a calm second personality.",c9_n:"Wanlin Su (22)",c9_r:"Culture Publishing Group・Editor-in-Chief",c9_p:"Born Mar 7・167 cm",c9_d:"Perfectionist with a strong sense of duty who can't say no. Collects fountain pens, loves web novels.",c10_n:"Yurou Gao (27)",c10_r:"Control Systems／AI Algorithm Expert",c10_p:"Born Nov 12・167 cm・Deep-purple long ponytail",c10_d:"Focused, strong-willed, sharp intuition — lead expert of the Zero-Second Braking Project.",c11_n:"Lucia Gallo (29)",c11_r:"Mechanical Materials Expert",c11_p:"Born Sep 3・170 cm・Short blonde ponytail",c11_d:"Italian perfectionist who demands 0.01mm tolerances; direct emotions, says problems out loud.",c12_n:"Yutang Zhang (24)",c12_r:"Auto Repair Technician",c12_p:"Born Aug 15・165 cm",c12_d:"Calm and terse — until a confused customer with a breakdown triggers a flood of technical terms.",c13_n:"Yuchen Su (24)",c13_r:"Police Station Officer",c13_p:"Born May 19・166 cm",c13_d:"Cheerful, kind, patient. Art-school grad and Yueqing's friend, aiming to become a detective sergeant.",c14_n:"Yunjie Li (25)",c14_r:"Police Station Officer",c14_p:"Born Oct 12・166 cm",c14_d:"Strong sense of justice, principled in everything, especially empathetic toward the elderly and vulnerable.",c15_n:"Zhixia Lin (6)",c15_r:"Little Observer",c15_p:"Born Jul 20・112 cm・Chestnut twin tails",c15_d:"A little girl quietly observing the world, often appearing with cats — the office ladies' healing mascot.",rec_h:"Also Recommended",rec_sub:"Other corners of the same universe — go take a look.",rec1_d:"AI cat shorts where cats solve human problems.",rec2_n:"Rain Alley, Calico & the Nameless Summer",rec2_d:"A story-driven visual novel: Caicheng, a calico cat, and one summer. In development.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Low-energy days and lying-flat philosophy, with XiaoBi and friends.",
+
+
+
+
+
+
+
+
+rec_h:"Also Recommended",rec_sub:"Other corners of the same universe — go take a look.",rec1_d:"AI cat shorts where cats solve human problems.",rec2_n:"Rain Alley, Calico & the Nameless Summer",rec2_d:"A story-driven visual novel: Caicheng, a calico cat, and one summer. In development.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Low-energy days and lying-flat philosophy, with XiaoBi and friends.",
 foot1:"柚月晴の職場サバイバル図鑑｜Photoreal illustrated stories・5 languages・Daily series",foot_fb:"Follow the series on Facebook →",
 foot2:"Yueqing is a fictional character; her photoreal look is AI-generated. Stories are works of fiction — any resemblance means it probably happened in your office too."},
 ja:{title:"柚月晴の職場サバイバル図鑑｜柚月晴的職場生存圖鑑",search:"図鑑を検索：会長、会議、コーヒー、猫…",count:n=>"全 "+n+" 格の図鑑",
@@ -323,15 +227,15 @@ ep1_t:"入社初日の「会長キャップ」危機",ep1_s:"赤いキャップ�
 ep2_t:"会議室スクリーンの「猫プレゼン」",ep2_s:"上司に「投影をお願い」と言われてボタンを押したら、大画面に出たのはQ3データではなく、蝶ネクタイの茶トラ猫だった。",
 ep3_t:"給湯室の「高級コーヒー豆」事件",ep3_s:"この豆、香りが濃くて粒も大きい——会長の高級フリーズドライ鮭をコーヒーに挽く直前、許秘書が現れた。",
 empty:"この格の図鑑はまだ未収集。柚月晴は失敗の途上です。お楽しみに 🌸",
-stories_h:"📖 図鑑物語・全文",stories_sub:"選択した言語で全文表示、公式サイト版",
-rules_h:"🌸 柚月晴のサバイバル心得",rules_sub:"失敗は怖くない。集めないことこそ、もったいない。",
-rule1:"<b>心得一・笑顔が先</b>状況が読めないときは、まず笑う。笑顔はOLの第一防衛線で、いちばん安い危機管理。",
-rule2:"<b>心得二・失敗は記録</b>ドジは全部図鑑に書く。昨日の恥は、明日同僚を笑わせる資本になる。",
-rule3:"<b>心得三・定時退勤</b>本当の笑顔は限定品、退勤後に配布。サバイバルの最終目標は、生きてオフィスビルを出ること。",
-chars_h:"登場人物",chars_sub:"小釧国際貿易グループ・庶務課の日常",
-c1_n:"柚月晴（22）",c1_r:"ブランドマーケティング部・インターン",c1_p:"4/12生・165cm・黒いロングツインテール",c1_d:"台湾と日本のハーフ（横浜の父、台南の母）、黒いツインテール、同僚からは「小太陽」。おっちょこちょいで天然、猫と歌が大好き、夢は音楽と猫のバイリンガルカフェ——図鑑の収集者本人。",
-c2_n:"柚月嵐（31）",c2_r:"保健室・駐在医／晴晴の姉",c2_p:"10/21生・167cm・赤茶色ハイツインテール",c2_d:"元気で明るく、妹をからかうのが大好き。よくマーケティング部に来て人を下午茶に連れ出す。残業と健康ネタのツッコミ担当。",
-c3_n:"黃語心（29）",c3_r:"投資戦略研究部・主任",c3_p:"167cm・ダークチェスナットの低ポニーテール",c3_d:"冷静で理性的、一言で場を締める。会議・数字・給料ネタでは、部屋でいちばん頭が冴えている人。",c4_n:"唐釧瑄（27）",c4_r:"小釧グループ・董事長",c4_p:"9/9生・金色ロングヘア",c4_d:"変わった社長で子会社が山ほどある。柚月晴は本社勤務、その本社も変わっていて猫をたくさん飼っている。ツンデレ仕事人間、赤い帽子には Make Cats Great Again。",c5_n:"許宜宸（26）",c5_r:"董事長秘書",c5_p:"1/11生・168cm・銀紫ピンクのグラデーション巻き髪",c5_d:"東大政治学科、理性と規律と実行力の塊。プライベートは優しくて少し怠け者、冷静な自分をツッコむ。",c6_n:"林可馨（24）",c6_r:"行政アシスタント／晴晴の親友",c6_p:"4/21生・162cm",c6_d:"堅実で勤勉、疲れたと言いながら全部やり遂げる。ノートPCにコーヒーをこぼした時の救急反応が持ち味。",c7_n:"賴思妤（23）",c7_r:"マーケティング部・シニアデジタルマーケティングマネージャー",c7_p:"7/15生・162cm",c7_d:"表向きは物静か、頭の回転は超高速、SNSの裏側を操る人。ライトノベルの表紙を198冊描いた。",c8_n:"沈櫻（22）",c8_r:"トレーディングルーム室長",c8_p:"2/28生・168cm・黒いロングヘア",c8_d:"優しくて活発、猫のぬいぐるみが大好き。集中すると冷静な第二人格に切り替わる。",c9_n:"蘇婉琳（22）",c9_r:"文化出版グループ・編集長",c9_p:"3/7生・167cm",c9_d:"完璧主義で責任感が強く、断るのが苦手。万年筆集めとネット小説が好き。",c10_n:"高語柔（27）",c10_r:"制御システム／AIアルゴリズム専門家",c10_p:"11/12生・167cm・深紫ロングポニーテール",c10_d:"集中力と意志が強く直感が鋭い、「零秒ブレーキ計画」の首席専門家。",c11_n:"ルチア・ガッロ（29）",c11_r:"機械材料専門家",c11_p:"9/3生・170cm・金色ショートポニーテール",c11_d:"イタリア人女性、完璧主義で公差0.01mm要求。感情はストレート、問題は直接言う。",c12_n:"張羽棠（24）",c12_r:"自動車整備技師",c12_p:"8/15生・165cm",c12_d:"落ち着いて言葉少な。故障が分からない客に会うと技術用語が連発する。",c13_n:"蘇語晨（24）",c13_r:"派出所警察官",c13_p:"5/19生・166cm",c13_d:"明るく親切で忍耐強い。美術学科出身で晴晴の友人、目標は刑事になること。",c14_n:"李昀潔（25）",c14_r:"派出所警察官",c14_p:"10/12生・166cm",c14_d:"正義感が強く何事も原則通り、お年寄りや弱い立場の人に特に共感する。",c15_n:"林知夏（6）",c15_r:"小さな観察者",c15_p:"7/20生・112cm・栗色ツインテール",c15_d:"静かに世界を観察する小さな女の子。よく猫と一緒に現れる、OLたちの癒し担当。",rec_h:"おすすめリンク",rec_sub:"同じ宇宙のほかの場所も、のぞいてみて。",rec1_d:"AI猫ショートドラマ、人間の面倒は猫が解決。",rec2_n:"雨巷三花と無名の夏",rec2_d:"ストーリー重視のビジュアルノベル、官采澄と三毛猫の夏。開発中。",rec3_n:"小比兔 LazyLife",rec3_d:"低エネルギーな日常と寝そべり哲学、小比兔と仲間たち。",
+
+
+
+
+
+
+
+
+rec_h:"おすすめリンク",rec_sub:"同じ宇宙のほかの場所も、のぞいてみて。",rec1_d:"AI猫ショートドラマ、人間の面倒は猫が解決。",rec2_n:"雨巷三花と無名の夏",rec2_d:"ストーリー重視のビジュアルノベル、官采澄と三毛猫の夏。開発中。",rec3_n:"小比兔 LazyLife",rec3_d:"低エネルギーな日常と寝そべり哲学、小比兔と仲間たち。",
 foot1:"柚月晴的職場生存圖鑑｜実写風イラスト・5言語連載・毎日更新",foot_fb:"Facebookで連載を追う →",
 foot2:"柚月晴は架空のキャラクターで、実写風の姿はAI生成です。物語は創作です。似ていたら、あなたの職場でも起きたのでしょう。"},
 de:{title:"Yueqings Büro-Überlebensführer｜柚月晴の職場サバイバル図鑑",search:"Im Führer suchen: Vorsitzende, Meeting, Kaffee, Katze…",count:n=>n+" Einträge gesammelt",
@@ -346,15 +250,15 @@ ep1_t:"Die „Vorsitzenden-Kappen“-Krise am ersten Tag",ep1_s:"Sie hielt die V
 ep2_t:"Die „Katzen-Präsentation“ auf der Meeting-Leinwand",ep2_s:"Ihr Chef sagte „Du projizierst die Folien.“ Sie drückte den Knopf — und auf der großen Leinwand standen keine Q3-Zahlen, sondern eine orange Katze mit Fliege, die den ganzen Raum verurteilte.",
 ep3_t:"Die „Premium-Kaffeebohnen“-Verwechslung in der Teeküche",ep3_s:"Diese Bohnen duften so reich, die Stücke so groß — Sekretärin Xu kam gerade noch rechtzeitig, bevor sie den Premium-Gefrierlachs der Vorsitzenden zu Kaffee mahlte.",
 empty:"Dieser Eintrag ist noch nicht gesammelt. Yueqing ist auf dem Weg zur nächsten Panne — bleib dran 🌸",
-stories_h:"📖 Ganze Geschichten",stories_sub:"Ganze Geschichte in der gewählten Sprache, offizielle Website-Ausgabe",
-rules_h:"🌸 Yueqings Überlebensregeln",rules_sub:"柚月晴のサバイバル心得 — Pannen sind nicht schlimm; sie nicht zu sammeln wäre die Verschwendung.",
-rule1:"<b>Regel 1・Lächeln zuerst</b>Wenn du die Lage nicht lesen kannst, lächle zuerst. Ein Lächeln ist die erste Verteidigungslinie einer OL und das billigste Krisenmanagement.",
-rule2:"<b>Regel 2・Spuren hinterlassen</b>Schreib jede Verwechslung in den Führer. Die Peinlichkeit von gestern ist das Kapital, um morgen Kollegen zum Lachen zu bringen.",
-rule3:"<b>Regel 3・Pünktlich gehen</b>Echte Lächeln sind limitiert und werden nach Feierabend ausgegeben. Das ultimative Überlebensziel: lebend aus dem Bürogebäude gehen.",
-chars_h:"Figuren",chars_sub:"Alltag in der Allgemeinen Abteilung der Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Brand-Marketing・Praktikantin",c1_p:"Geboren 12. Apr.・165 cm・Lange schwarze Zöpfe",c1_d:"Taiwanesisch-japanisch (Vater aus Yokohama, Mutter aus Tainan), schwarze Zöpfe, Spitzname „Kleine Sonne“. Tollpatschig und verträumt, liebt Katzen und Singen, träumt von einem zweisprachigen Musik-und-Katzen-Café — sie ist die Sammlerin dieses Führers.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Betriebsärztin／Yueqings große Schwester",c2_p:"Geboren 21. Okt.・167 cm・Rotbraune hohe Zöpfe",c2_d:"Hell und herzlich, neckt ihre kleine Schwester am liebsten und überfällt oft das Marketing, um Leute zum Nachmittagstee zu schleppen. Zuständig für Überstunden- und Gesundheits-Sprüche.",
-c3_n:"Yuxin Huang (29)",c3_r:"Investmentstrategie-Forschung・Direktorin",c3_p:"167 cm・Dunkelkastanienbrauner tiefer Pferdeschwanz",c3_d:"Ruhig und rational, beendet jede Szene mit einem Satz. Bei Meetings, Zahlen und Gehaltsthemen ist sie der klarste Kopf im Raum.",c4_n:"Chuanxuan Tang (27)",c4_r:"Xiaochuan-Gruppe・Vorsitzende",c4_p:"Geboren 9. Sep.・Langes blondes Haar",c4_d:"Eine seltsame Chefin mit Tochterfirmen überall; Yueqing arbeitet in der Zentrale, die auch seltsam ist — sie hält eine Menge Katzen. Tsundere-Workaholic, rote Kappe: Make Cats Great Again.",c5_n:"Yichen Xu (26)",c5_r:"Sekretärin der Vorsitzenden",c5_p:"Geboren 11. Jan.・168 cm・Silber-violett-rosa Wellen",c5_d:"Politik-Absolventin der Uni Tokio: rational, diszipliniert, unaufhaltsam. Privat sanft, faul und spottet über ihre eigene Coolness.",c6_n:"Kexin Lin (24)",c6_r:"Verwaltungsassistentin／Yueqings beste Freundin",c6_p:"Geboren 21. Apr.・162 cm",c6_d:"Bodenständig und fleißig, jammert über Müdigkeit und erledigt trotzdem alles. Berühmt für Kaffee-auf-Laptop-Rettungsreflexe.",c7_n:"Siyu Lai (23)",c7_r:"Marketing・Senior Digital-Marketing-Managerin",c7_p:"Geboren 15. Juli・162 cm",c7_d:"Ruhig an der Oberfläche, blitzschnelles Gehirn, steuert das Social-Backend. Hat 198 Light-Novel-Cover gezeichnet.",c8_n:"Ying Shen (22)",c8_r:"Leiterin des Trading Rooms",c8_p:"Geboren 28. Feb.・168 cm・Langes schwarzes Haar",c8_d:"Sanft, sprudelnd, liebt Katzenplüsch; bei Konzentration wechselt sie zu einer ruhigen zweiten Persönlichkeit.",c9_n:"Wanlin Su (22)",c9_r:"Culture Publishing Group・Chefredakteurin",c9_p:"Geboren 7. März・167 cm",c9_d:"Perfektionistin mit starkem Pflichtgefühl, die nicht Nein sagen kann. Sammelt Füller, liebt Web-Romane.",c10_n:"Yurou Gao (27)",c10_r:"Steuerungssysteme／KI-Algorithmus-Expertin",c10_p:"Geboren 12. Nov.・167 cm・Tiefvioletter langer Pferdeschwanz",c10_d:"Fokussiert, willensstark, scharfe Intuition — Chefexpertin des Null-Sekunden-Bremsprojekts.",c11_n:"Lucia Gallo (29)",c11_r:"Expertin für mechanische Werkstoffe",c11_p:"Geboren 3. Sep.・170 cm・Kurzer blonder Pferdeschwanz",c11_d:"Italienische Perfektionistin mit 0,01-mm-Toleranzen; direkte Gefühle, spricht Probleme offen aus.",c12_n:"Yutang Zhang (24)",c12_r:"Kfz-Technikerin",c12_p:"Geboren 15. Aug.・165 cm",c12_d:"Ruhig und wortkarg — bis ein ratloser Kunde mit Panne eine Flut von Fachbegriffen auslöst.",c13_n:"Yuchen Su (24)",c13_r:"Polizistin auf der Wache",c13_p:"Geboren 19. Mai・166 cm",c13_d:"Fröhlich, freundlich, geduldig. Kunst-Absolventin und Yueqings Freundin, will Kriminalbeamtin werden.",c14_n:"Yunjie Li (25)",c14_r:"Polizistin auf der Wache",c14_p:"Geboren 12. Okt.・166 cm",c14_d:"Starkes Gerechtigkeitsgefühl, prinzipientreu in allem, besonders einfühlsam gegenüber Älteren und Schwachen.",c15_n:"Zhixia Lin (6)",c15_r:"Kleine Beobachterin",c15_p:"Geboren 20. Juli・112 cm・Kastanienbraune Zöpfe",c15_d:"Ein kleines Mädchen, das still die Welt beobachtet, oft mit Katzen — das Heilungsmaskottchen der Bürodamen.",rec_h:"Auch empfohlen",rec_sub:"Andere Ecken desselben Universums — schau vorbei.",rec1_d:"KI-Katzenkurzfilme, in denen Katzen menschliche Probleme lösen.",rec2_n:"Regengasse, Glückskatze & der namenlose Sommer",rec2_d:"Story-Visual-Novel: Caicheng, eine Glückskatze und ein Sommer. In Entwicklung.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Energiesparende Tage und Liegen-Philosophie mit XiaoBi und Freunden.",
+
+
+
+
+
+
+
+
+rec_h:"Auch empfohlen",rec_sub:"Andere Ecken desselben Universums — schau vorbei.",rec1_d:"KI-Katzenkurzfilme, in denen Katzen menschliche Probleme lösen.",rec2_n:"Regengasse, Glückskatze & der namenlose Sommer",rec2_d:"Story-Visual-Novel: Caicheng, eine Glückskatze und ein Sommer. In Entwicklung.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Energiesparende Tage und Liegen-Philosophie mit XiaoBi und Freunden.",
 foot1:"柚月晴の職場サバイバル図鑑｜Fotorealistische Bildergeschichten・5 Sprachen・Tägliche Serie",foot_fb:"Serie auf Facebook folgen →",
 foot2:"Yueqing ist eine fiktive Figur; ihr fotorealistisches Aussehen ist KI-generiert. Die Geschichten sind Fiktion — Ähnlichkeiten bedeuten wohl, dass es in deinem Büro auch passiert ist."},
 fr:{title:"Le guide de survie au bureau de Yueqing｜柚月晴の職場サバイバル図鑑",search:"Chercher dans le guide : présidente, réunion, café, chat…",count:n=>n+" entrées collectées",
@@ -369,24 +273,24 @@ ep1_t:"La crise de la « casquette de la présidente » le premier jour",ep1_s:"
 ep2_t:"La « présentation du chat » sur l'écran de réunion",ep2_s:"Son manager dit « c'est toi qui projettes ». Elle lança la projection — et le grand écran montra, au lieu des chiffres du T3, un chat roux à nœud papillon jugeant toute la salle.",
 ep3_t:"La confusion des « grains de café premium » à l'office",ep3_s:"Ces grains sentent si bon, les morceaux sont si gros — la secrétaire Xu arriva juste avant qu'elle ne moule le saumon lyophilisé premium de la présidente en café.",
 empty:"Cette entrée n'est pas encore collectée. Yueqing est en route vers sa prochaine gaffe — à suivre 🌸",
-stories_h:"📖 Histoires complètes",stories_sub:"Histoire complète dans la langue choisie, édition du site officiel",
-rules_h:"🌸 Les règles de survie de Yueqing",rules_sub:"柚月晴のサバイバル心得 — les gaffes ne font pas peur ; ne pas les collecter, voilà le gâchis.",
-rule1:"<b>Règle 1・Sourire d'abord</b>Quand tu ne sais pas lire la situation, souris d'abord. Le sourire est la première ligne de défense d'une OL, et la gestion de crise la moins chère.",
-rule2:"<b>Règle 2・Laisser une trace</b>Écris chaque confusion dans le guide. La honte d'hier est le capital pour faire rire les collègues demain.",
-rule3:"<b>Règle 3・Partir à l'heure</b>Les vrais sourires sont en édition limitée, distribués après le travail. L'objectif ultime de survie : sortir vivante de l'immeuble de bureaux.",
-chars_h:"Personnages",chars_sub:"Le quotidien du service des affaires générales de Xiaochuan International Trading",
-c1_n:"Yueqing Yuzuki (22)",c1_r:"Marketing de marque・Stagiaire",c1_p:"Née le 12 avril・165 cm・Longues couettes noires",c1_d:"Taïwano-japonaise (père de Yokohama, mère de Tainan), couettes noires, surnommée « Petit Soleil ». Maladroite et tête en l'air, adore les chats et le chant, rêve d'un café bilingue musique et chats — c'est elle, la collectionneuse de ce guide.",
-c2_n:"Yuelan Yuzuki (31)",c2_r:"Médecin de l'infirmerie／Grande sœur de Yueqing",c2_p:"Née le 21 oct.・167 cm・Couettes hautes brun-roux",c2_d:"Lumineuse et chaleureuse, adore taquiner sa petite sœur et débarque souvent au marketing pour entraîner les gens au thé de l'après-midi. Responsable des vannes heures sup et santé.",
-c3_n:"Yuxin Huang (29)",c3_r:"Recherche en stratégie d'investissement・Directrice",c3_p:"167 cm・Queue basse châtain foncé",c3_d:"Calme et rationnelle, elle clôt chaque scène en une phrase. Réunions, chiffres, salaires : c'est la tête la plus claire de la pièce.",c4_n:"Chuanxuan Tang (27)",c4_r:"Groupe Xiaochuan・Présidente",c4_p:"Née le 9 sept.・Longs cheveux blonds",c4_d:"Une patronne étrange avec des filiales partout ; Yueqing travaille au siège, lui aussi étrange — il héberge plein de chats. Workaholic tsundere, casquette rouge : Make Cats Great Again.",c5_n:"Yichen Xu (26)",c5_r:"Secrétaire de la présidente",c5_p:"Née le 11 janv.・168 cm・Ondulations argent-violet-rose",c5_d:"Diplômée en politique de l'université de Tokyo : rationnelle, disciplinée, inarrêtable. En privé, douce, paresseuse, et se moque de son air cool.",c6_n:"Kexin Lin (24)",c6_r:"Assistante admin／Meilleure amie de Yueqing",c6_p:"Née le 21 avril・162 cm",c6_d:"Terre-à-terre et diligente, elle se plaint d'être fatiguée tout en finissant tout. Célèbre pour ses réflexes café-sur-ordinateur.",c7_n:"Siyu Lai (23)",c7_r:"Marketing・Responsable marketing digital senior",c7_p:"Née le 15 juil.・162 cm",c7_d:"Calme en surface, cerveau éclair, elle pilote les réseaux en coulisses. A dessiné 198 couvertures de light novels.",c8_n:"Ying Shen (22)",c8_r:"Cheffe de la salle des marchés",c8_p:"Née le 28 fév.・168 cm・Longs cheveux noirs",c8_d:"Douce et pétillante, adore les peluches chat ; concentrée, elle bascule vers une seconde personnalité calme.",c9_n:"Wanlin Su (22)",c9_r:"Groupe d'édition culturelle・Rédactrice en chef",c9_p:"Née le 7 mars・167 cm",c9_d:"Perfectionniste au sens du devoir aigu, incapable de dire non. Collectionne les stylos plume, adore les web-romans.",c10_n:"Yurou Gao (27)",c10_r:"Systèmes de contrôle／Experte algorithmes IA",c10_p:"Née le 12 nov.・167 cm・Longue queue violette foncée",c10_d:"Concentrée, volonté de fer, intuition aiguë — experte en chef du projet Freinage Zéro Seconde.",c11_n:"Lucia Gallo (29)",c11_r:"Experte en matériaux mécaniques",c11_p:"Née le 3 sept.・170 cm・Courte queue blonde",c11_d:"Perfectionniste italienne exigeant des tolérances de 0,01 mm ; émotions directes, elle dit les problèmes tout haut.",c12_n:"Yutang Zhang (24)",c12_r:"Technicienne automobile",c12_p:"Née le 15 août・165 cm",c12_d:"Calme et laconique — jusqu'à ce qu'un client perdu avec une panne déclenche un flot de termes techniques.",c13_n:"Yuchen Su (24)",c13_r:"Policière au commissariat",c13_p:"Née le 19 mai・166 cm",c13_d:"Joyeuse, gentille, patiente. Diplômée en art et amie de Yueqing, elle vise le poste d'enquêtrice.",c14_n:"Yunjie Li (25)",c14_r:"Policière au commissariat",c14_p:"Née le 12 oct.・166 cm",c14_d:"Sens aigu de la justice, des principes en tout, particulièrement empathique envers les personnes âgées et vulnérables.",c15_n:"Zhixia Lin (6)",c15_r:"Petite observatrice",c15_p:"Née le 20 juil.・112 cm・Couettes châtain",c15_d:"Une petite fille qui observe le monde en silence, souvent avec des chats — la mascotte apaisante des employées.",rec_h:"Aussi recommandé",rec_sub:"D'autres coins du même univers — allez voir.",rec1_d:"Courts-métrages de chats IA où les chats règlent les problèmes humains.",rec2_n:"Ruelle de pluie, chat calico et l'été sans nom",rec2_d:"Visual novel narratif : Caicheng, un chat calico et un été. En développement.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Jours basse énergie et philosophie du repos, avec XiaoBi et ses amis.",
+
+
+
+
+
+
+
+
+rec_h:"Aussi recommandé",rec_sub:"D'autres coins du même univers — allez voir.",rec1_d:"Courts-métrages de chats IA où les chats règlent les problèmes humains.",rec2_n:"Ruelle de pluie, chat calico et l'été sans nom",rec2_d:"Visual novel narratif : Caicheng, un chat calico et un été. En développement.",rec3_n:"XiaoBi Rabbit LazyLife",rec3_d:"Jours basse énergie et philosophie du repos, avec XiaoBi et ses amis.",
 foot1:"柚月晴の職場サバイバル図鑑｜Histoires illustrées photoréalistes・5 langues・Série quotidienne",foot_fb:"Suivre la série sur Facebook →",
 foot2:"Yueqing est un personnage fictif ; son apparence photoréaliste est générée par IA. Les histoires sont des fictions — toute ressemblance signifie sans doute que c'est aussi arrivé dans ton bureau."}
 };
-const ZH={};document.querySelectorAll('[data-i18n]').forEach(el=>{ZH[el.dataset.i18n]=el.innerHTML;});
+Object.assign(I18N.en,{nav_home:"Home",nav_articles:"Articles"});Object.assign(I18N.ja,{nav_home:"ホーム",nav_articles:"物語"});Object.assign(I18N.de,{nav_home:"Start",nav_articles:"Artikel"});Object.assign(I18N.fr,{nav_home:"Accueil",nav_articles:"Articles"});const ZH={};document.querySelectorAll('[data-i18n]').forEach(el=>{ZH[el.dataset.i18n]=el.innerHTML;});
 const ZH_META={title:document.title,search:"搜尋圖鑑：董事長、會議、咖啡、猫…",count:n=>'共 '+n+' 格圖鑑'};
 let lang='zh';
 const cards=[...document.querySelectorAll('.card')];
 const caps=[...document.querySelectorAll('.cap')];
-const q=document.getElementById('q'),count=document.getElementById('count'),empty=document.getElementById('empty');
+const q=document.getElementById('q')||{value:'',placeholder:'',addEventListener(){}},count=document.getElementById('count')||{textContent:''},empty=document.getElementById('empty')||{style:{}};
 let cat='all';
 function apply(){
   const kw=q.value.trim().toLowerCase();let n=0;
@@ -420,7 +324,7 @@ function setLang(l){
 document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 caps.forEach(b=>b.onclick=()=>{caps.forEach(x=>x.classList.remove('on'));b.classList.add('on');cat=b.dataset.cat;apply();});
 q.addEventListener('input',apply);
-document.getElementById('stat-count').textContent=cards.length;
+(document.getElementById('stat-count')||{}).textContent=cards.length;
 const urlLang=new URLSearchParams(location.search).get('lang');
 let saved=null;try{saved=localStorage.getItem('yuzuki-lang');}catch(e){}
 setLang(urlLang||saved||'zh');
